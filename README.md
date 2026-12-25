@@ -60,6 +60,7 @@
 | [0486-predict-the-winner](https://github.com/allknowledge34/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/allknowledge34/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0667-beautiful-arrangement-ii](https://github.com/allknowledge34/leetcode-solutions/tree/master/0667-beautiful-arrangement-ii) |
+| [0672-bulb-switcher-ii](https://github.com/allknowledge34/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/allknowledge34/leetcode-solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/allknowledge34/leetcode-solutions/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/allknowledge34/leetcode-solutions/tree/master/0836-rectangle-overlap) |
@@ -532,6 +533,7 @@
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/allknowledge34/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/allknowledge34/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/allknowledge34/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/allknowledge34/leetcode-solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/allknowledge34/leetcode-solutions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -563,6 +565,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/allknowledge34/leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0301-remove-invalid-parentheses](https://github.com/allknowledge34/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/allknowledge34/leetcode-solutions/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/allknowledge34/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/allknowledge34/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/allknowledge34/leetcode-solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1096-brace-expansion-ii](https://github.com/allknowledge34/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
@@ -1032,6 +1035,7 @@
 | [0231-power-of-two](https://github.com/allknowledge34/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/allknowledge34/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0401-binary-watch](https://github.com/allknowledge34/leetcode-solutions/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/allknowledge34/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/allknowledge34/leetcode-solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/allknowledge34/leetcode-solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/allknowledge34/leetcode-solutions/tree/master/0868-binary-gap) |
